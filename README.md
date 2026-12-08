@@ -2,21 +2,15 @@
 
 > 这个项目目前处于非常早期的实验性阶段（咕咕咕）
 
----
-
 ## 简介
 
 这是合肥工业大学 Minecraft 社团官网的项目。
 
 使用了 Next.js 15 App Router、React 19、TypeScript 和 Tailwind CSS 4 驱动此网站的运行。
 
----
-
 ## 怎么运行
 
 首先你需要安装 Nodejs, 然后在项目根目录下运行 `npm run dev`, 就这么简单
-
----
 
 ## AI 开发指南
 

@@ -1,0 +1,11 @@
+export { EventTab } from "./event-tab";
+export { PrizeTab } from "./prize-tab";
+export { LogTab } from "./log-tab";
+export { SubmissionTab } from "./submission-tab";
+export { AiTuningTab } from "./ai-tuning-tab";
+export { ModerationTab } from "./moderation-tab";
+export { UploadTab } from "./upload-tab";
+export { GalleryTab } from "./gallery-tab";
+export { SettingsTab } from "./settings-tab";
+export { MemberTagsTab } from "./member-tags-tab";
+export { MemberTab } from "./member-tab";

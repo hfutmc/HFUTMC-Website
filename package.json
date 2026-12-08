@@ -1,0 +1,38 @@
+{
+  "name": "nextjs-1",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/start-ui-demo.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.3.2",
+    "@aws-sdk/client-s3": "^3.1098.0",
+    "@aws-sdk/s3-presigned-post": "^3.1098.0",
+    "@aws-sdk/s3-request-presigner": "^3.1098.0",
+    "@langchain/openai": "^1.5.10",
+    "cloudflared": "^0.7.1",
+    "next": "15.5.25",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-easy-crop": "^6.2.3",
+    "sharp": "^0.35.3",
+    "skinview3d": "^3.4.2"
+  },
+  "devDependencies": {
+    "@emnapi/core": "1.10.0",
+    "@emnapi/runtime": "1.11.3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.25",
+    "localtunnel": "^2.0.2",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
